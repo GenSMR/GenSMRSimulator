@@ -1,0 +1,26 @@
+[project]
+dependencies = [
+    "flake8>=7.2.0",
+    "flask>=3.1.1",
+    "matplotlib>=3.10.5",
+    "numpy>=2.2.6",
+    "pandas>=2.3.2",
+    "pydantic>=2.11.5",
+    "pydantic-settings>=2.9.1",
+    "pyqt5>=5.15.11",
+    "python-settings>=0.2.3",
+    "ruff>=0.12.9",
+    "kaleido>=1.2.0",
+    "memray>=1.19.1",
+]
+description = "Simulates the entire GEN system to give accurate performance metrics estimations"
+name = "gen-simulator"
+readme = "README.md"
+requires-python = ">=3.11"
+version = "0.1.0"
+
+[dependency-groups]
+test = ["flake8<8.0.0,>=7.2.0"]
+
+[tool.ruff.lint]
+ignore = ["F541"]

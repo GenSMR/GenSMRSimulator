@@ -1,0 +1,304 @@
+{
+  "continent_latencies": {
+    "Asia": {
+      "Asia": {
+        "baseline_ms": 40.0,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "North America": {
+        "baseline_ms": 219.65,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "South America": {
+        "baseline_ms": 228.82,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "Europe": {
+        "baseline_ms": 156.87,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "Africa": {
+        "baseline_ms": 126.23,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "Australia": {
+        "baseline_ms": 93.29,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      }
+    },
+    "North America": {
+      "Asia": {
+        "baseline_ms": 219.65,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "North America": {
+        "baseline_ms": 33.0,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "South America": {
+        "baseline_ms": 112.6,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "Europe": {
+        "baseline_ms": 82.98,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "Africa": {
+        "baseline_ms": 184.76,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "Australia": {
+        "baseline_ms": 228.84,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      }
+    },
+    "South America": {
+      "Asia": {
+        "baseline_ms": 228.82,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "North America": {
+        "baseline_ms": 112.6,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "South America": {
+        "baseline_ms": 33.0,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "Europe": {
+        "baseline_ms": 137.96,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "Africa": {
+        "baseline_ms": 109.01,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "Australia": {
+        "baseline_ms": 192.0,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      }
+    },
+    "Europe": {
+      "Asia": {
+        "baseline_ms": 156.87,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "North America": {
+        "baseline_ms": 82.98,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "South America": {
+        "baseline_ms": 137.96,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "Europe": {
+        "baseline_ms": 21.8,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "Africa": {
+        "baseline_ms": 131.98,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "Australia": {
+        "baseline_ms": 242.92,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      }
+    },
+    "Africa": {
+      "Asia": {
+        "baseline_ms": 126.23,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "North America": {
+        "baseline_ms": 184.76,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "South America": {
+        "baseline_ms": 109.01,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "Europe": {
+        "baseline_ms": 131.98,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "Africa": {
+        "baseline_ms": 40.0,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "Australia": {
+        "baseline_ms": 159.57,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      }
+    },
+    "Australia": {
+      "Asia": {
+        "baseline_ms": 93.29,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "North America": {
+        "baseline_ms": 228.84,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "South America": {
+        "baseline_ms": 192.0,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "Europe": {
+        "baseline_ms": 242.92,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "Africa": {
+        "baseline_ms": 159.57,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      },
+      "Australia": {
+        "baseline_ms": 26.0,
+        "jitter_mean_ms": 2.4,
+        "jitter_sd_ms": 1.2,
+        "tail_prob": 0.006,
+        "tail_scale_ms": 12.0,
+        "tail_alpha": 1.7
+      }
+    }
+  }
+}
