@@ -21,6 +21,14 @@ class ResultsManager(BaseModel, ABC):
     def is_fully_loaded(self) -> bool:
         return True
 
+    def get_leader_follower_diff_times(self, block_number: SequenceNumber) -> dict[ValidatorID, float]:
+        leader_id = self.output.leader_id.ids[block_number]
+        return {
+            follower_id: (self.output.consensus[follower_id].blocks[block_number].start_consensus -
+                          self.output.consensus[leader_id].blocks[block_number].start_consensus)
+            for follower_id in self.output.follower_ids(block_number)
+        }
+
     def _leader_consensus_end_time(self, block_number: int) -> float:
         leader_id = self.output.leader_id.ids[block_number]
         return self.output.consensus[leader_id].blocks[block_number].end_consensus

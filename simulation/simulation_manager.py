@@ -24,6 +24,7 @@ from simulation.gen_infrastructure.processing_unit import ShardID
 from simulation.gen_infrastructure.matrix import Matrix
 from simulation.infrastructure.message_dispatcher import MessageDispatcher
 from simulation.infrastructure.message_dispatcher import FastMessageDispatcher     # noqa: F401
+from simulation.results import FullResults
 from simulation.schedule_manager.scheduler import Scheduler
 from simulation.output import Output, PartialOutput
 from simulation.settings import Settings
@@ -155,6 +156,11 @@ class SimulationManager:
             self.simulation_saver.save_leftover_simulation(
                 settings=self.settings,
                 leftover_output=self.output,
+            )
+        else:
+            self.results = FullResults(
+                settings=self.settings,
+                output=self.output,
             )
 
         return end_time - begin_time
